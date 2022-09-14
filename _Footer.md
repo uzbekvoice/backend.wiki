@@ -1,1 +1,1 @@
-< [Home page](https://github.com/uzbekvoice/backend/wiki)
+[Home page](https://github.com/uzbekvoice/backend/wiki)
