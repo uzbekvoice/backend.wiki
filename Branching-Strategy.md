@@ -15,7 +15,8 @@ For example:
 
 `enhancement-2-Develop-core-for-backend`
 
-## Additional quick help
-How to create new branch?
+## How to create new branch?
+
+Execute following command on your terminal:
 
 `git branch -b branch-name`
