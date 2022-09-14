@@ -23,7 +23,6 @@ How to run guide:
    DB_PASSWORD=db_pass
    DB_HOST=db_host
    DB_PORT=db_port```
-
 6. Apply migrations:
 
    `python src/manage.py migrate`
