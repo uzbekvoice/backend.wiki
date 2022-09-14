@@ -14,3 +14,8 @@ Resulting name of branch should look like:
 For example:
 
 `enhancement-2-Develop-core-for-backend`
+
+## Additional quick help
+How to create new branch?
+
+`git branch -b branch-name`
