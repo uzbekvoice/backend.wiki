@@ -15,14 +15,15 @@ How to run guide:
 
 5. Put following content in `.env`:
 
-   ``DEBUG=on/off
+   ```DEBUG=on/off
    SECRET_KEY=secret_key
    DB_ENGINE=engine
    DB_NAME=db_name
    DB_USER=db_user
    DB_PASSWORD=db_pass
    DB_HOST=db_host
-   DB_PORT=db_port``
+   DB_PORT=db_port```
+
 6. Apply migrations:
 
    `python src/manage.py migrate`
